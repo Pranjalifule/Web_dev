@@ -1,0 +1,27 @@
+#main-topic{
+        color: blue;
+}
+*{
+    text-align: center;
+}
+h3,h1,h5{
+    font-family: Georgia ;
+}
+.paragraph{
+    color: beige;
+    background-color: cornflowerblue;
+}
+button:hover {
+    background-color: rgb(62, 3, 101);
+    color: rgb(214, 226, 226);
+}
+.paragraph:nth-of-type(odd) {
+  color: blue;
+  background-color:yellow ;
+}
+h1::first-letter{
+    color: red;
+}
+input:checked + label {
+    color: rgb(254, 20, 16);
+}
